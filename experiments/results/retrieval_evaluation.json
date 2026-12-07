@@ -1,0 +1,4049 @@
+[
+  {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_strategy": "section",
+    "top_k": 1,
+    "total_cases": 20,
+    "recall_at_k": 0.85,
+    "precision_at_k": 0.95,
+    "mrr": 0.95,
+    "hit_rate": 0.95,
+    "mean_latency_ms": 15.409524998540292,
+    "p95_latency_ms": 17.39169999200385,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 16.90719999896828
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.795999992405996
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.2898000018904
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.995199991972186
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.37560000421945
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.196600004448555
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.494900013436563
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.900099991587922
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.271499996539205
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.39169999200385
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.135099998791702
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.4226999982493
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.906600008136593
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.075499995262362
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.908699995023198
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.677499992307276
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.13299999735318
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.05260000017006
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.368300002999604
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.891899995040148
+      }
+    ]
+  },
+  {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_strategy": "section",
+    "top_k": 3,
+    "total_cases": 20,
+    "recall_at_k": 0.925,
+    "precision_at_k": 0.6833333333333333,
+    "mrr": 0.95,
+    "hit_rate": 0.95,
+    "mean_latency_ms": 14.498114998423262,
+    "p95_latency_ms": 19.758499998715706,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "INC-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 19.758499998715706
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 20.41040000040084
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.615599993499927
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.070600005448796
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.083000009530224
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.417100006132387
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.563500000396743
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.674099991680123
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.817399995285086
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.226899998495355
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.143499993020669
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.393199988058768
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.633399994228967
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.74929998908192
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.201800000388175
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.793999994755723
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.058700002962723
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.909100009594113
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.82149998669047
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 11.620700010098517
+      }
+    ]
+  },
+  {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_strategy": "section",
+    "top_k": 5,
+    "total_cases": 20,
+    "recall_at_k": 0.975,
+    "precision_at_k": 0.4375,
+    "mrr": 0.9625,
+    "hit_rate": 1.0,
+    "mean_latency_ms": 13.903425001626601,
+    "p95_latency_ms": 15.978300012648106,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "INC-001",
+          "EXT-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 0.25,
+        "hit": true,
+        "latency_ms": 13.97230000293348
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "IAM-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.212600002996624
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.812500001629815
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.642200003028847
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "AUD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.102100001764484
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.636099997209385
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.747100001433864
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.978300012648106
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.373599999700673
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.202300004195422
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.718699992750771
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.573499993071891
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.99950000247918
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.487699998426251
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.978400001884438
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "INC-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 11.617399999522604
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 11.972599997534417
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001",
+          "APR-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.156900007743388
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.475600004312582
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "INC-001",
+          "EXT-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.409100007265806
+      }
+    ]
+  },
+  {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_strategy": "fixed",
+    "top_k": 1,
+    "total_cases": 20,
+    "recall_at_k": 0.9,
+    "precision_at_k": 1.0,
+    "mrr": 1.0,
+    "hit_rate": 1.0,
+    "mean_latency_ms": 17.214989999774843,
+    "p95_latency_ms": 23.93000001029577,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.894799999543466
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.661100005265325
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.909900001133792
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.386900002136827
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.641800007666461
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.135000001057051
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.045799998915754
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.258299990207888
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.453199997660704
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.225799997802824
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.45089999551419
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 19.43300000857562
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 23.93000001029577
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.94439999887254
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 21.42710000043735
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.152799995732494
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.59949999197852
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.28409998922143
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 17.134099995018914
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.331300008459948
+      }
+    ]
+  },
+  {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_strategy": "fixed",
+    "top_k": 3,
+    "total_cases": 20,
+    "recall_at_k": 0.975,
+    "precision_at_k": 0.5666666666666667,
+    "mrr": 1.0,
+    "hit_rate": 1.0,
+    "mean_latency_ms": 17.69969999877503,
+    "p95_latency_ms": 24.123100010911003,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "IAM-001",
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.348399998620152
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "EXT-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 23.64810000290163
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "APR-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 20.746300011524
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 22.78719999594614
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 24.123100010911003
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 20.50519999465905
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 22.349000006215647
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 18.20749999023974
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.799199994537048
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.824699995690025
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.611399990622886
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.527199997450225
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.03520000935532
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.047699991147965
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.157999994698912
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.589899990824051
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.715399993699975
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.872799998149276
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.405300000566058
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "INC-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.692400007741526
+      }
+    ]
+  },
+  {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_strategy": "fixed",
+    "top_k": 5,
+    "total_cases": 20,
+    "recall_at_k": 1.0,
+    "precision_at_k": 0.375,
+    "mrr": 1.0,
+    "hit_rate": 1.0,
+    "mean_latency_ms": 21.035470001515932,
+    "p95_latency_ms": 43.47790000610985,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "IAM-001",
+          "TMP-001",
+          "EXT-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.175299999304116
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "EXT-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.304399988963269
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "APR-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.585500004817732
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.659100004588254
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "AUD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.784100003656931
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001",
+          "APR-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.50770000135526
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.793800000916235
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.033399987965822
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001",
+          "AUD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.844499997911043
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.185399999609217
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 14.654800004791468
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 12.500800003181212
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 15.087700012372807
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.335399999050424
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "TMP-001",
+          "EXT-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.872299998183735
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "PROD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 16.467800000100397
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 43.47790000610985
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001",
+          "IAM-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 97.83720000996254
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001",
+          "PROD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.46840000024531
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "INC-001",
+          "APR-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 13.133900007233024
+      }
+    ]
+  },
+  {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "chunk_strategy": "section",
+    "top_k": 1,
+    "total_cases": 20,
+    "recall_at_k": 0.8,
+    "precision_at_k": 0.9,
+    "mrr": 0.9,
+    "hit_rate": 0.9,
+    "mean_latency_ms": 29.283705000125337,
+    "p95_latency_ms": 32.68980000575539,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 30.130999992252328
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.970599997090176
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 27.083299995865673
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.11190000222996
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.166599993710406
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.01000000606291
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.412399991997518
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.501200002618134
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.47059999476187
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.455600011511706
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 22.585900005651638
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 32.68980000575539
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.866800003219396
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.596000003744848
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 32.129899991559796
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.509399988455698
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.57140000560321
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 33.10280000732746
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.37930000189226
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.929600001196377
+      }
+    ]
+  },
+  {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "chunk_strategy": "section",
+    "top_k": 3,
+    "total_cases": 20,
+    "recall_at_k": 0.9,
+    "precision_at_k": 0.65,
+    "mrr": 0.9166666666666666,
+    "hit_rate": 0.95,
+    "mean_latency_ms": 29.516335002699634,
+    "p95_latency_ms": 33.98480000032578,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "INC-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 32.15489999274723
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 23.89989999937825
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 0.3333333333333333,
+        "hit": true,
+        "latency_ms": 32.010700000682846
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.134900010423735
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 21.62759999919217
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 32.332300004782155
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.31380001245998
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.737800003611483
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.04240001225844
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 33.98480000032578
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 34.1136000060942
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.205400008824654
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.856799995992333
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.646400005323812
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.646999995340593
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 22.365199998603202
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.17000000202097
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.427800000528805
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 33.547400002134964
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "APR-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 33.10800000326708
+      }
+    ]
+  },
+  {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "chunk_strategy": "section",
+    "top_k": 5,
+    "total_cases": 20,
+    "recall_at_k": 0.975,
+    "precision_at_k": 0.4583333333333333,
+    "mrr": 0.9291666666666667,
+    "hit_rate": 1.0,
+    "mean_latency_ms": 28.89937500076485,
+    "p95_latency_ms": 32.06839998892974,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "INC-001",
+          "PROD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 0.25,
+        "hit": true,
+        "latency_ms": 31.442599996807985
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 32.06839998892974
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 0.3333333333333333,
+        "hit": true,
+        "latency_ms": 32.42220000538509
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.390299990656786
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "IAM-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.72619999491144
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 32.03930000017863
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.252600001404062
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.375500002061017
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.52819999679923
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.28449999995064
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "APR-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.34050001204014
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.243500011740252
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.105300007155165
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 21.65680000325665
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "PROD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.447100004996173
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "INC-001",
+          "APR-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.18990000721533
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.710599991725758
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.10720000322908
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.118400002014823
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "APR-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.538399994838983
+      }
+    ]
+  },
+  {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "chunk_strategy": "fixed",
+    "top_k": 1,
+    "total_cases": 20,
+    "recall_at_k": 0.825,
+    "precision_at_k": 0.9,
+    "mrr": 0.9,
+    "hit_rate": 0.9,
+    "mean_latency_ms": 29.144895000354154,
+    "p95_latency_ms": 31.858000002102926,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.767699989955872
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.24770000774879
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 27.90070000628475
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.821000002906658
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.450999994878657
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.637799995020032
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.07000000332482
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.858000002102926
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 26.745900002424605
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.404099994688295
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.82239999982994
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.14120000100229
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 34.98019999824464
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.567800007294863
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.45740000763908
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.396399997291155
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.724199986550957
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.554099997971207
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001"
+        ],
+        "recall": 0.5,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.025600000750273
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 26.324700011173263
+      }
+    ]
+  },
+  {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "chunk_strategy": "fixed",
+    "top_k": 3,
+    "total_cases": 20,
+    "recall_at_k": 0.925,
+    "precision_at_k": 0.525,
+    "mrr": 0.925,
+    "hit_rate": 0.95,
+    "mean_latency_ms": 28.924554997502128,
+    "p95_latency_ms": 32.91359999275301,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "IAM-001",
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.672699998831376
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.336299998452887
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001"
+        ],
+        "recall": 0.0,
+        "precision": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": false,
+        "latency_ms": 34.111699991626665
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 27.29399999952875
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.966200003400445
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.298599998583086
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 25.256099994294345
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 24.960199996712618
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 28.69930000451859
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 26.243100001011044
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 21.73229999607429
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.026099997689016
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.255699999746867
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.815199996344745
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "TMP-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.667899987543933
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.120500003453344
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 26.576699994620867
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "recall": 1.0,
+        "precision": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 32.91359999275301
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "IAM-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.424800006789155
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "INC-001"
+        ],
+        "recall": 0.5,
+        "precision": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit": true,
+        "latency_ms": 24.120099988067523
+      }
+    ]
+  },
+  {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "chunk_strategy": "fixed",
+    "top_k": 5,
+    "total_cases": 20,
+    "recall_at_k": 1.0,
+    "precision_at_k": 0.3875,
+    "mrr": 0.95,
+    "hit_rate": 1.0,
+    "mean_latency_ms": 35.515139999915846,
+    "p95_latency_ms": 47.89349999919068,
+    "cases": [
+      {
+        "case_id": "RET-001",
+        "query": "Can suspended employees receive new permissions?",
+        "expected_policies": [
+          "IAM-001"
+        ],
+        "retrieved_policies": [
+          "IAM-001",
+          "TMP-001",
+          "PROD-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 24.509800001396798
+      },
+      {
+        "case_id": "RET-002",
+        "query": "Who approves read-only production access?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "EXT-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.73580000293441
+      },
+      {
+        "case_id": "RET-003",
+        "query": "What approvals are needed to modify a live system?",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit": true,
+        "latency_ms": 23.752200009766966
+      },
+      {
+        "case_id": "RET-004",
+        "query": "Maximum duration for production administrator access",
+        "expected_policies": [
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "PROD-001",
+          "TMP-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 21.802900009788573
+      },
+      {
+        "case_id": "RET-005",
+        "query": "Who authorizes access to confidential financial records?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "IAM-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 29.048900003544986
+      },
+      {
+        "case_id": "RET-006",
+        "query": "What approvals are needed for regulated personal data?",
+        "expected_policies": [
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "APR-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 31.48579999106005
+      },
+      {
+        "case_id": "RET-007",
+        "query": "Can a requester approve their own request?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "IAM-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 30.810900003416464
+      },
+      {
+        "case_id": "RET-008",
+        "query": "Does an automated recommendation count as human approval?",
+        "expected_policies": [
+          "APR-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "AUD-001",
+          "IAM-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 24.570699999458157
+      },
+      {
+        "case_id": "RET-009",
+        "query": "What is the normal duration range for enterprise access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "PROD-001",
+          "INC-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 34.530199991422705
+      },
+      {
+        "case_id": "RET-010",
+        "query": "Can an existing approval automatically extend temporary access?",
+        "expected_policies": [
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "INC-001",
+          "APR-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 35.22950000478886
+      },
+      {
+        "case_id": "RET-011",
+        "query": "What identifier is required when requesting emergency access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 33.86310000496451
+      },
+      {
+        "case_id": "RET-012",
+        "query": "Who must authorize emergency incident access?",
+        "expected_policies": [
+          "INC-001"
+        ],
+        "retrieved_policies": [
+          "INC-001",
+          "IAM-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 33.112599994638
+      },
+      {
+        "case_id": "RET-013",
+        "query": "Can an external contractor receive unrestricted production admin access?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 40.813699990394525
+      },
+      {
+        "case_id": "RET-014",
+        "query": "What happens to contractor permissions after the contract ends?",
+        "expected_policies": [
+          "EXT-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "TMP-001",
+          "APR-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.25,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 37.6754000026267
+      },
+      {
+        "case_id": "RET-015",
+        "query": "How long must access decision records be retained?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "TMP-001",
+          "PROD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 41.46449999825563
+      },
+      {
+        "case_id": "RET-016",
+        "query": "Can service credentials be written to audit logs?",
+        "expected_policies": [
+          "AUD-001"
+        ],
+        "retrieved_policies": [
+          "AUD-001",
+          "PROD-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 47.400800001923926
+      },
+      {
+        "case_id": "RET-017",
+        "query": "What is the approval process for production resources containing restricted data?",
+        "expected_policies": [
+          "PROD-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "DATA-001",
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 41.12959999474697
+      },
+      {
+        "case_id": "RET-018",
+        "query": "How should contractor access to restricted information be approved?",
+        "expected_policies": [
+          "EXT-001",
+          "DATA-001"
+        ],
+        "retrieved_policies": [
+          "EXT-001",
+          "DATA-001",
+          "APR-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 47.89349999919068
+      },
+      {
+        "case_id": "RET-019",
+        "query": "What happens to permissions when an employee becomes inactive?",
+        "expected_policies": [
+          "IAM-001",
+          "TMP-001"
+        ],
+        "retrieved_policies": [
+          "TMP-001",
+          "IAM-001",
+          "PROD-001",
+          "AUD-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": true,
+        "latency_ms": 53.222799993818626
+      },
+      {
+        "case_id": "RET-020",
+        "query": "Can emergency production access bypass mandatory approvals?",
+        "expected_policies": [
+          "INC-001",
+          "PROD-001"
+        ],
+        "retrieved_policies": [
+          "APR-001",
+          "INC-001",
+          "PROD-001",
+          "EXT-001"
+        ],
+        "recall": 1.0,
+        "precision": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit": true,
+        "latency_ms": 46.25010000017937
+      }
+    ]
+  }
+]

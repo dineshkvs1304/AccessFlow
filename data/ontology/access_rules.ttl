@@ -1,0 +1,88 @@
+
+@prefix af: <https://accessflow.example/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Standard access duration
+
+af:StandardDurationRule a af:AccessRule ;
+    rdfs:label "Standard access duration" ;
+    af:policyId "TMP-001" ;
+    af:maxDurationDays 90 ;
+    af:ruleDescription "Standard access must not exceed ninety days." .
+
+# Production environment rules
+
+af:ProductionReadRule a af:AccessRule ;
+    rdfs:label "Production read access" ;
+    af:policyId "PROD-001" ;
+    af:appliesToEnvironment af:Production ;
+    af:appliesToPermission af:Read ;
+    af:requiresApproval af:ResourceOwner ;
+    af:ruleDescription "Production read access requires resource owner approval." .
+
+af:ProductionWriteRule a af:AccessRule ;
+    rdfs:label "Production write access" ;
+    af:policyId "PROD-001" ;
+    af:appliesToEnvironment af:Production ;
+    af:appliesToPermission af:Write ;
+    af:requiresApproval af:ResourceOwner ;
+    af:requiresApproval af:InformationSecurity ;
+    af:maxDurationDays 7 ;
+    af:ruleDescription "Production write access requires owner and security approval." .
+
+af:ProductionAdminRule a af:AccessRule ;
+    rdfs:label "Production administrative access" ;
+    af:policyId "PROD-001" ;
+    af:appliesToEnvironment af:Production ;
+    af:appliesToPermission af:Admin ;
+    af:requiresApproval af:ResourceOwner ;
+    af:requiresApproval af:SecurityAdministrator ;
+    af:maxDurationDays 1 ;
+    af:ruleDescription "Production administrative access is limited to twenty-four hours." .
+
+# Data classification rules
+
+af:ConfidentialDataRule a af:AccessRule ;
+    rdfs:label "Confidential data access" ;
+    af:policyId "DATA-001" ;
+    af:appliesToClassification af:Confidential ;
+    af:requiresApproval af:ResourceOwner ;
+    af:ruleDescription "Confidential data access requires resource owner approval." .
+
+af:RestrictedDataRule a af:AccessRule ;
+    rdfs:label "Restricted data access" ;
+    af:policyId "DATA-001" ;
+    af:appliesToClassification af:Restricted ;
+    af:requiresApproval af:ResourceOwner ;
+    af:requiresApproval af:InformationSecurity ;
+    af:ruleDescription "Restricted data access requires owner and security approval." .
+
+# Contractor access rules
+
+af:ContractorAccessRule a af:AccessRule ;
+    rdfs:label "Contractor access requirements" ;
+    af:policyId "EXT-001" ;
+    af:contractorOnly true ;
+    af:requiresApproval af:BusinessSponsor ;
+    af:requiresApproval af:ResourceOwner ;
+    af:requiresManualReview true ;
+    af:ruleDescription "Contractor access requires sponsor and contract eligibility verification." .
+
+af:ContractorProductionAdminRule a af:AccessRule ;
+    rdfs:label "Contractor production administration review" ;
+    af:policyId "EXT-001" ;
+    af:contractorOnly true ;
+    af:appliesToEnvironment af:Production ;
+    af:appliesToPermission af:Admin ;
+    af:requiresManualReview true ;
+    af:ruleDescription "Production administration requires verification of contractor access scope." .
+
+# Emergency access rules
+
+af:EmergencyAccessRule a af:AccessRule ;
+    rdfs:label "Emergency access authorization" ;
+    af:policyId "INC-001" ;
+    af:emergencyOnly true ;
+    af:requiresApproval af:SecurityAdministrator ;
+    af:requiresManualReview true ;
+    af:ruleDescription "Emergency access requires incident verification and security authorization." .

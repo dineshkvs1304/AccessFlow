@@ -1,0 +1,39 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	interpret_request(interpret_request)
+	retrieve_enterprise_context(retrieve_enterprise_context)
+	retrieve_policy_evidence(retrieve_policy_evidence)
+	validate_enterprise_policy(validate_enterprise_policy)
+	mark_denied(mark_denied)
+	mark_manual_review(mark_manual_review)
+	mark_approval_required(mark_approval_required)
+	mark_eligible(mark_eligible)
+	mark_failed(mark_failed)
+	generate_report(generate_report)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> interpret_request;
+	interpret_request -. &nbsp;failed&nbsp; .-> mark_failed;
+	interpret_request -. &nbsp;continue&nbsp; .-> retrieve_enterprise_context;
+	mark_approval_required --> generate_report;
+	mark_denied --> generate_report;
+	mark_eligible --> generate_report;
+	mark_failed --> generate_report;
+	mark_manual_review --> generate_report;
+	retrieve_enterprise_context -. &nbsp;failed&nbsp; .-> mark_failed;
+	retrieve_enterprise_context -. &nbsp;continue&nbsp; .-> retrieve_policy_evidence;
+	retrieve_policy_evidence -. &nbsp;failed&nbsp; .-> mark_failed;
+	retrieve_policy_evidence -. &nbsp;continue&nbsp; .-> validate_enterprise_policy;
+	validate_enterprise_policy -. &nbsp;approval_required&nbsp; .-> mark_approval_required;
+	validate_enterprise_policy -. &nbsp;denied&nbsp; .-> mark_denied;
+	validate_enterprise_policy -. &nbsp;eligible&nbsp; .-> mark_eligible;
+	validate_enterprise_policy -. &nbsp;failed&nbsp; .-> mark_failed;
+	validate_enterprise_policy -. &nbsp;manual_review&nbsp; .-> mark_manual_review;
+	generate_report --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

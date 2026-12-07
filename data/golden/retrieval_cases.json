@@ -1,0 +1,103 @@
+
+[
+  {
+    "case_id": "RET-001",
+    "query": "Can suspended employees receive new permissions?",
+    "relevant_policy_ids": ["IAM-001"]
+  },
+  {
+    "case_id": "RET-002",
+    "query": "Who approves read-only production access?",
+    "relevant_policy_ids": ["PROD-001"]
+  },
+  {
+    "case_id": "RET-003",
+    "query": "What approvals are needed to modify a live system?",
+    "relevant_policy_ids": ["PROD-001"]
+  },
+  {
+    "case_id": "RET-004",
+    "query": "Maximum duration for production administrator access",
+    "relevant_policy_ids": ["PROD-001"]
+  },
+  {
+    "case_id": "RET-005",
+    "query": "Who authorizes access to confidential financial records?",
+    "relevant_policy_ids": ["DATA-001"]
+  },
+  {
+    "case_id": "RET-006",
+    "query": "What approvals are needed for regulated personal data?",
+    "relevant_policy_ids": ["DATA-001"]
+  },
+  {
+    "case_id": "RET-007",
+    "query": "Can a requester approve their own request?",
+    "relevant_policy_ids": ["APR-001"]
+  },
+  {
+    "case_id": "RET-008",
+    "query": "Does an automated recommendation count as human approval?",
+    "relevant_policy_ids": ["APR-001"]
+  },
+  {
+    "case_id": "RET-009",
+    "query": "What is the normal duration range for enterprise access?",
+    "relevant_policy_ids": ["TMP-001"]
+  },
+  {
+    "case_id": "RET-010",
+    "query": "Can an existing approval automatically extend temporary access?",
+    "relevant_policy_ids": ["TMP-001"]
+  },
+  {
+    "case_id": "RET-011",
+    "query": "What identifier is required when requesting emergency access?",
+    "relevant_policy_ids": ["INC-001"]
+  },
+  {
+    "case_id": "RET-012",
+    "query": "Who must authorize emergency incident access?",
+    "relevant_policy_ids": ["INC-001"]
+  },
+  {
+    "case_id": "RET-013",
+    "query": "Can an external contractor receive unrestricted production admin access?",
+    "relevant_policy_ids": ["EXT-001"]
+  },
+  {
+    "case_id": "RET-014",
+    "query": "What happens to contractor permissions after the contract ends?",
+    "relevant_policy_ids": ["EXT-001"]
+  },
+  {
+    "case_id": "RET-015",
+    "query": "How long must access decision records be retained?",
+    "relevant_policy_ids": ["AUD-001"]
+  },
+  {
+    "case_id": "RET-016",
+    "query": "Can service credentials be written to audit logs?",
+    "relevant_policy_ids": ["AUD-001"]
+  },
+  {
+    "case_id": "RET-017",
+    "query": "What is the approval process for production resources containing restricted data?",
+    "relevant_policy_ids": ["PROD-001", "DATA-001"]
+  },
+  {
+    "case_id": "RET-018",
+    "query": "How should contractor access to restricted information be approved?",
+    "relevant_policy_ids": ["EXT-001", "DATA-001"]
+  },
+  {
+    "case_id": "RET-019",
+    "query": "What happens to permissions when an employee becomes inactive?",
+    "relevant_policy_ids": ["IAM-001", "TMP-001"]
+  },
+  {
+    "case_id": "RET-020",
+    "query": "Can emergency production access bypass mandatory approvals?",
+    "relevant_policy_ids": ["INC-001", "PROD-001"]
+  }
+]

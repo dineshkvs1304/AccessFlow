@@ -1,0 +1,57 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Testing and static analysis
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases and vector storage
+*.db
+*.sqlite3
+storage/
+chroma_data/
+
+# Logs and generated reports
+*.log
+logs/
+reports/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal documents
+/result/
+
+# Temporary project exports
+/AccessFlow_*.txt
+/AccessFlow_*.zip
+
+# Local backups
+*.backup
+*.bak

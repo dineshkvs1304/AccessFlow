@@ -1,0 +1,153 @@
+
+@prefix af: <https://accessflow.example/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+af:EnterpriseOntology a owl:Ontology ;
+    rdfs:label "AccessFlow Enterprise Ontology" ;
+    owl:versionInfo "1.0" ;
+    rdfs:comment "Semantic vocabulary for enterprise access governance." .
+
+# Core enterprise classes
+
+af:Employee a owl:Class .
+af:Contractor a owl:Class ;
+    rdfs:subClassOf af:Employee .
+
+af:Department a owl:Class .
+af:Resource a owl:Class .
+af:AccessRequest a owl:Class .
+af:Permission a owl:Class .
+af:Environment a owl:Class .
+af:Classification a owl:Class .
+af:ApprovalRole a owl:Class .
+af:AccessRule a owl:Class .
+
+# Enterprise relationships
+
+af:belongsTo a owl:ObjectProperty ;
+    rdfs:domain af:Employee ;
+    rdfs:range af:Department .
+
+af:ownsResource a owl:ObjectProperty ;
+    rdfs:domain af:Department ;
+    rdfs:range af:Resource .
+
+af:submitsRequest a owl:ObjectProperty ;
+    rdfs:domain af:Employee ;
+    rdfs:range af:AccessRequest .
+
+af:targetsResource a owl:ObjectProperty ;
+    rdfs:domain af:AccessRequest ;
+    rdfs:range af:Resource .
+
+af:requestsPermission a owl:ObjectProperty ;
+    rdfs:domain af:AccessRequest ;
+    rdfs:range af:Permission .
+
+af:hostedIn a owl:ObjectProperty ;
+    rdfs:domain af:Resource ;
+    rdfs:range af:Environment .
+
+af:classifiedAs a owl:ObjectProperty ;
+    rdfs:domain af:Resource ;
+    rdfs:range af:Classification .
+
+# Rule matching relationships
+
+af:appliesToEnvironment a owl:ObjectProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range af:Environment .
+
+af:appliesToPermission a owl:ObjectProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range af:Permission .
+
+af:appliesToClassification a owl:ObjectProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range af:Classification .
+
+af:requiresApproval a owl:ObjectProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range af:ApprovalRole .
+
+# Rule attributes
+
+af:policyId a owl:DatatypeProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range xsd:string .
+
+af:maxDurationDays a owl:DatatypeProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range xsd:integer .
+
+af:contractorOnly a owl:DatatypeProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range xsd:boolean .
+
+af:emergencyOnly a owl:DatatypeProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range xsd:boolean .
+
+af:requiresManualReview a owl:DatatypeProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range xsd:boolean .
+
+af:ruleDescription a owl:DatatypeProperty ;
+    rdfs:domain af:AccessRule ;
+    rdfs:range xsd:string .
+
+af:code a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+# Permission individuals
+
+af:Read a af:Permission ;
+    af:code "read" ;
+    rdfs:label "Read access" .
+
+af:Write a af:Permission ;
+    af:code "write" ;
+    rdfs:label "Write access" .
+
+af:Admin a af:Permission ;
+    af:code "admin" ;
+    rdfs:label "Administrative access" .
+
+# Environment individuals
+
+af:Development a af:Environment ;
+    af:code "development" .
+
+af:Staging a af:Environment ;
+    af:code "staging" .
+
+af:Production a af:Environment ;
+    af:code "production" .
+
+# Classification individuals
+
+af:Internal a af:Classification ;
+    af:code "internal" .
+
+af:Confidential a af:Classification ;
+    af:code "confidential" .
+
+af:Restricted a af:Classification ;
+    af:code "restricted" .
+
+# Approval authorities
+
+af:ResourceOwner a af:ApprovalRole ;
+    af:code "resource_owner" .
+
+af:InformationSecurity a af:ApprovalRole ;
+    af:code "information_security" .
+
+af:SecurityAdministrator a af:ApprovalRole ;
+    af:code "security_administrator" .
+
+af:BusinessSponsor a af:ApprovalRole ;
+    af:code "business_sponsor" .
